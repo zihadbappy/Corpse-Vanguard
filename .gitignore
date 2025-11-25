@@ -1,0 +1,20 @@
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Mm]emoryCaptures/
+AssetStoreTools*
+
+# Ignore auto generated files
+*.csproj
+*.sln
+*.user
+*.vs/
+*.unityproj
+
+# Cache
+*/.vs/
+*.pidb
+*.booproj
